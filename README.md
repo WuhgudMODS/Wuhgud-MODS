@@ -24,6 +24,6 @@ A lightweight IKEMEN GO V1.0 compatibility repair that helps prevent game settin
 
 Compatible VPFG 2.0 / MapOptionsPlus configurations required.
 
-**[Download VPFG Persistent Settings Fix v15](PASTE_GITHUB_RELEASE_LINK_HERE)**
+**[Download VPFG Persistent Settings Fix v15](https://github.com/WuhgudMODS/Wuhgud-MODS/releases/tag/settings-v15)**
 
 Free to download. Optional donations support future Wuhgud MODS development.
